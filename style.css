@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+/* Parallax background setup */
+.parallax {
+    min-height: 100vh;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.bg1 {
+    background-image: url('./images/img1.jpeg'); /* Pizza */
+}
+.bg2 {
+    background-image: url('./images/img2.jpeg'); /* Burger */
+}
+.bg3 {
+    background-image: url('./images/img3.avif'); /* Cafe */
+}
+
+.content {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Normal section */
+.normal {
+    padding: 50px;
+    background: #fff7f0;
+    color: #333;
+}
+.normal h2 {
+    color: #e67e22;
+}
+.normal ul {
+    list-style: none;
+    margin-top: 20px;
+}
+.normal ul li {
+    padding: 10px;
+    font-size: 18px;
+}
